@@ -1,0 +1,16 @@
+{
+  "name": "Flame Lab",
+  "short_name": "Flame Lab",
+  "description": "A safe fire sandbox game: light candles, build campfires, launch fireworks.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#1a0c06",
+  "theme_color": "#1a0c06",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

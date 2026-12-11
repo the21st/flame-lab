@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Flame Lab">
+<meta name="theme-color" content="#1a0c06">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" type="image/png" href="icons/icon-192.png">
+<title>Flame Lab</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="game"></canvas>
+
+<div id="hud">
+  <div id="top">
+    <button id="btnMenu" class="round" aria-label="Menu">🏠</button>
+    <div id="goalBox">
+      <div id="levelName"></div>
+      <div id="goalText"></div>
+      <div id="goalBar"><div id="goalFill"></div></div>
+    </div>
+    <div class="right">
+      <button id="btnClear" class="round" aria-label="Clear">🧹</button>
+      <button id="btnSound" class="round" aria-label="Sound">🔊</button>
+      <button id="btnReset" class="round" aria-label="Restart">↻</button>
+    </div>
+  </div>
+  <div id="tests"></div>
+  <div id="toolbar"></div>
+  <div id="drawer"></div>
+</div>
+
+<div id="menu" class="screen">
+  <div class="menuInner">
+    <h1><span class="flameTitle">🔥</span> Flame Lab</h1>
+    <p class="sub">Light it up! Every level makes a bigger fire.</p>
+    <div id="levelGrid"></div>
+    <p class="safety">Real matches and lighters? Only with a grown-up! 🧑‍🚒</p>
+  </div>
+</div>
+
+<div id="intro" class="modal hidden">
+  <div class="card">
+    <div id="introIcon" class="bigIcon"></div>
+    <h2 id="introTitle"></h2>
+    <p id="introText"></p>
+    <p id="introFact" class="fact"></p>
+    <button id="introGo" class="big">Let's go! 🔥</button>
+  </div>
+</div>
+
+<div id="win" class="modal hidden">
+  <div class="card">
+    <div class="bigIcon">🏆</div>
+    <h2 id="winTitle">You did it!</h2>
+    <p id="winText"></p>
+    <div class="row">
+      <button id="winStay" class="big alt">Keep playing</button>
+      <button id="winNext" class="big">Next level ▶</button>
+    </div>
+  </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
